@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+bestex_merge
+*.o
+
+# Runtime output
+merged_output.txt
+tmp/
+
+# Generated input copies (recreate with file_generation_script.sh)
+data/CSCO_*.txt
+data/MSFT_*.txt
